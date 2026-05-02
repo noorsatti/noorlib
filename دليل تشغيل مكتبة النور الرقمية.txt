@@ -1,0 +1,31 @@
+# ===================================
+# دليل تشغيل مكتبة النور الرقمية
+# ===================================
+
+# 1. إنشاء المشروع
+mkdir digital-library
+cd digital-library
+
+# 2. إنشاء الهيكل
+mkdir -p server/data server/uploads/books server/uploads/covers server/routes
+mkdir -p public/css public/js public/assets
+
+# 3. نسخ الملفات إلى أماكنها (كما في الهيكل أعلاه)
+# - package.json → الجذر
+# - server.js → server/
+# - index.html → public/
+# - admin.html → public/
+# - style.css → public/css/
+# - app.js → public/js/
+# - admin.js → public/js/
+
+# 4. تثبيت المتطلبات
+npm install
+
+# 5. التشغيل
+npm start
+
+# 6. افتح المتصفح
+# الموقع: http://localhost:3000
+# لوحة التحكم: http://localhost:3000/admin.html
+# بيانات الدخول الافتراضية: admin / admin123

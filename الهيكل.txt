@@ -1,0 +1,25 @@
+digital-library/
+├── server/
+│   ├── server.js
+│   ├── package.json
+│   ├── database.js
+│   ├── routes/
+│   │   ├── books.js
+│   │   ├── upload.js
+│   │   └── auth.js
+│   ├── uploads/
+│   └── data/
+│       └── init.sql
+├── public/
+│   ├── index.html
+│   ├── css/
+│   │   └── style.css
+│   ├── js/
+│   │   ├── app.js
+│   │   ├── google-books.js
+│   │   ├── local-books.js
+│   │   └── admin.js
+│   ├── admin.html
+│   └── assets/
+│       └── fonts/
+└── README.md

@@ -1,0 +1,28 @@
+# ===================================
+# النشر على Railway.app
+# ===================================
+
+# 1. سجّل حساب في https://railway.app (مجاني)
+
+# 2. ثبّت Railway CLI
+npm install -g @railway/cli
+
+# 3. سجّل دخول
+railway login
+
+# 4. أنشئ مشروع جديد
+railway init
+
+# 5. أضف المتغيرات
+railway variables set JWT_SECRET=your-strong-secret-key-here
+railway variables set NODE_ENV=production
+railway variables set PORT=3000
+
+# 6. انشر
+railway up
+
+# 7. احصل على الرابط
+railway domain
+
+# ✅ موقعك الآن يعمل على رابط مثل:
+# https://noor-library.up.railway.app
